@@ -3,6 +3,7 @@
     "bchew"
   ],
   "branchPrefix": "renovate-",
+  "enabled": false,
   "constraints": {
     "npm": "11.21.3"
   },
